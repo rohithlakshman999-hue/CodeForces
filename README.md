@@ -6,16 +6,23 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 2 |
+| 2 | 3 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [dp](#dp) (1)
 - [greedy](#greedy) (1)
 - [sortings](#sortings) (1)
 
 ---
+
+### dp
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 474D | [Flowers](https://codeforces.com/contest/474/problem/D) | 1700 | [Java 8](https://github.com/rohithlakshman999-hue/CodeForces/blob/HEAD/474/D%20-%20Flowers/solution.java) |
 
 ### greedy
 
