@@ -6,35 +6,35 @@
 
 | Total Problems | Topics |
 |---|---|
-| 2 | 3 |
+| 1 | 3 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [dp](#dp) (1)
-- [greedy](#greedy) (1)
-- [sortings](#sortings) (1)
+- [dfs and similar](#dfs-and-similar) (1)
+- [graphs](#graphs) (1)
+- [trees](#trees) (1)
 
 ---
 
-### dp
+### dfs and similar
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
-| 474D | [Flowers](https://codeforces.com/contest/474/problem/D) | 1700 | [Java 8](https://github.com/rohithlakshman999-hue/CodeForces/blob/HEAD/474/D%20-%20Flowers/solution.java) |
+| 580C | [Kefa and Park](https://codeforces.com/contest/580/problem/C) | 1500 | [Java 8](https://github.com/rohithlakshman999-hue/CodeForces/blob/HEAD/580/C%20-%20Kefa%20and%20Park/solution.java) |
 
-### greedy
-
-| # | Problem | Difficulty | Solution |
-|---|---------|------------|----------|
-| 230A | [Dragons](https://codeforces.com/contest/230/problem/A) | 1000 | [Python 3](https://github.com/rohithlakshman999-hue/CodeForces/blob/HEAD/230/A%20-%20Dragons/solution.py) |
-
-### sortings
+### graphs
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
-| 230A | [Dragons](https://codeforces.com/contest/230/problem/A) | 1000 | [Python 3](https://github.com/rohithlakshman999-hue/CodeForces/blob/HEAD/230/A%20-%20Dragons/solution.py) |
+| 580C | [Kefa and Park](https://codeforces.com/contest/580/problem/C) | 1500 | [Java 8](https://github.com/rohithlakshman999-hue/CodeForces/blob/HEAD/580/C%20-%20Kefa%20and%20Park/solution.java) |
+
+### trees
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 580C | [Kefa and Park](https://codeforces.com/contest/580/problem/C) | 1500 | [Java 8](https://github.com/rohithlakshman999-hue/CodeForces/blob/HEAD/580/C%20-%20Kefa%20and%20Park/solution.java) |
 
 ---
 
